@@ -400,7 +400,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Nix
-        uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31
+        uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
         with:
           extra_nix_config: |
             experimental-features = nix-command flakes
@@ -544,7 +544,7 @@ jobs:
             --output _freebsd_stage/port
 
       - name: Start FreeBSD 15.1 VM
-        uses: cross-platform-actions/action@82668f1fbd89d9c99487604f822cbf6716f124d3 # v1.7.0
+        uses: cross-platform-actions/action@30cde56b87a128507bebea9531205087890ee360 # v1.8.0
         with:
           operating_system: freebsd
           architecture: x86-64
@@ -654,7 +654,7 @@ jobs:
             "$PRODUCT" "$SOURCE_COMMIT" "_openbsd_stage/${PRODUCT}-${SOURCE_COMMIT}.tar.gz" "$SOURCE_SHA256" >/dev/null
 
       - name: Start OpenBSD 8.0 VM
-        uses: cross-platform-actions/action@82668f1fbd89d9c99487604f822cbf6716f124d3 # v1.7.0
+        uses: cross-platform-actions/action@30cde56b87a128507bebea9531205087890ee360 # v1.8.0
         with:
           operating_system: openbsd
           architecture: x86-64
